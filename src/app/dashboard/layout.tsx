@@ -148,7 +148,7 @@ export default function DashboardLayout({
               </form>
             </div>
           </header>
-          <SidebarInset asChild>
+          <SidebarInset>
             <main className="flex-1 p-4 sm:p-6">{children}</main>
           </SidebarInset>
         </div>
