@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "resume-analysis",
+      "description": "Abstract image for resume analysis feature",
+      "imageUrl": "https://images.unsplash.com/photo-1747037632512-3bea94e6e618?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmFseXNpcyUyMGRvY3VtZW50fGVufDB8fHx8MTc2NjQ5Mzc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analysis document"
+    },
+    {
+      "id": "resume-builder",
+      "description": "Abstract image for resume builder feature",
+      "imageUrl": "https://images.unsplash.com/photo-1638802538115-041e14d28d6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidWlsZGluZyUyMGJsb2Nrc3xlbnwwfHx8fDE3NjY0NjY4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building blocks"
+    },
+    {
+      "id": "cover-letter",
+      "description": "Abstract image for cover letter generator feature",
+      "imageUrl": "https://images.unsplash.com/photo-1634562876572-5abe57afcceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3cml0aW5nJTIwbGV0dGVyfGVufDB8fHx8MTc2NjM3NzYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "writing letter"
+    },
+    {
+      "id": "linkedin-optimizer",
+      "description": "Abstract image for LinkedIn optimizer feature",
+      "imageUrl": "https://images.unsplash.com/photo-1603145733146-ae562a55031e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2NpYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2NjQ2Mjk2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social network"
+    },
+    {
+      "id": "mock-interview",
+      "description": "Abstract image for mock interview feature",
+      "imageUrl": "https://images.unsplash.com/photo-1702128411101-64f518101f03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb252ZXJzYXRpb24lMjBwZW9wbGV8ZW58MHx8fHwxNzY2NDkzNzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conversation people"
+    },
+    {
+      "id": "application-tracker",
+      "description": "Abstract image for application tracker feature",
+      "imageUrl": "https://images.unsplash.com/photo-1611224885990-ab7363d1f2a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxrYW5iYW4lMjBib2FyZHxlbnwwfHx8fDE3NjY0MzAxODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kanban board"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Placeholder for user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjYzOTEyMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
